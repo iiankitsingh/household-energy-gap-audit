@@ -1,0 +1,2 @@
+# Independent Apple Silicon replay
+The public source archive hash was verified and the full calculation and independent four-test audit rerun on an Apple M1 with Python 3.12.15 and NumPy 2.3.5. Both local runs agreed byte-for-byte. Daily, mask, and monthly CSVs matched the reference Linux output fingerprints. The sole metrics JSON difference was the recorded Python version (reference 3.12.16, replay 3.12.15); all numerical and other fields matched exactly. The raw archive and dated detail outputs were not committed.

@@ -1,0 +1,6 @@
+data/
+replay/
+results/daily_coverage.csv
+results/mask_results.csv
+__pycache__/
+.venv/
