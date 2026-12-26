@@ -1,0 +1,394 @@
+{
+  "archive_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "cohorts": {
+    "nonoverlap": {
+      "1": {
+        "eligible_starts": 22,
+        "methods": {
+          "bracketing_weeks": {
+            "bias_kwh": 0.9374931818181818,
+            "mae_kwh": 7.1259401515151515,
+            "mae_per_day_equivalent_kwh": 7.1259401515151515,
+            "mean_daywise_abs_kwh": 7.1259401515151515,
+            "median_abs_kwh": 4.956175,
+            "n": 22,
+            "p90_abs_kwh": 14.653188333333334,
+            "rmse_kwh": 8.828551417031516,
+            "zero_block_errors": 0
+          },
+          "historical_global": {
+            "bias_kwh": 2.710037912263849,
+            "mae_kwh": 6.753771778301751,
+            "mae_per_day_equivalent_kwh": 6.753771778301751,
+            "mean_daywise_abs_kwh": 6.753771778301751,
+            "median_abs_kwh": 6.394404578930516,
+            "n": 22,
+            "p90_abs_kwh": 14.33918457893052,
+            "rmse_kwh": 8.427379466379323,
+            "zero_block_errors": 0
+          },
+          "historical_weekday": {
+            "bias_kwh": 3.0667985319428923,
+            "mae_kwh": 6.8576419315686445,
+            "mae_per_day_equivalent_kwh": 6.8576419315686445,
+            "mean_daywise_abs_kwh": 6.8576419315686445,
+            "median_abs_kwh": 4.715861229086229,
+            "n": 22,
+            "p90_abs_kwh": 16.069525548489676,
+            "rmse_kwh": 8.851958139574677,
+            "zero_block_errors": 0
+          },
+          "observed_only": {
+            "bias_kwh": -23.216266666666666,
+            "mae_kwh": 23.216266666666666,
+            "mae_per_day_equivalent_kwh": 23.216266666666666,
+            "mean_daywise_abs_kwh": 23.216266666666666,
+            "median_abs_kwh": 23.02725,
+            "n": 22,
+            "p90_abs_kwh": 33.662976666666665,
+            "rmse_kwh": 24.549367754022143,
+            "zero_block_errors": 0
+          },
+          "previous_week": {
+            "bias_kwh": 2.8097151515151513,
+            "mae_kwh": 8.136239393939393,
+            "mae_per_day_equivalent_kwh": 8.136239393939393,
+            "mean_daywise_abs_kwh": 8.136239393939393,
+            "median_abs_kwh": 5.9394,
+            "n": 22,
+            "p90_abs_kwh": 17.762326666666674,
+            "rmse_kwh": 10.421134554836147,
+            "zero_block_errors": 0
+          }
+        },
+        "unique_target_days": 22
+      },
+      "3": {
+        "eligible_starts": 22,
+        "methods": {
+          "bracketing_weeks": {
+            "bias_kwh": 5.4944204545454545,
+            "mae_kwh": 12.294600757575758,
+            "mae_per_day_equivalent_kwh": 4.0982002525252526,
+            "mean_daywise_abs_kwh": 5.870154797979797,
+            "median_abs_kwh": 8.59715,
+            "n": 22,
+            "p90_abs_kwh": 27.61053000000001,
+            "rmse_kwh": 17.413176926609676,
+            "zero_block_errors": 0
+          },
+          "historical_global": {
+            "bias_kwh": 8.198942524670336,
+            "mae_kwh": 16.476520413064364,
+            "mae_per_day_equivalent_kwh": 5.492173471021455,
+            "mean_daywise_abs_kwh": 5.864204922908237,
+            "median_abs_kwh": 11.642980403458214,
+            "n": 22,
+            "p90_abs_kwh": 37.13349707012489,
+            "rmse_kwh": 20.919503638339357,
+            "zero_block_errors": 0
+          },
+          "historical_weekday": {
+            "bias_kwh": 8.450107345752471,
+            "mae_kwh": 17.21940872304308,
+            "mae_per_day_equivalent_kwh": 5.739802907681027,
+            "mean_daywise_abs_kwh": 5.985190492987274,
+            "median_abs_kwh": 12.183754040090509,
+            "n": 22,
+            "p90_abs_kwh": 34.913074017209475,
+            "rmse_kwh": 21.3647374979004,
+            "zero_block_errors": 0
+          },
+          "observed_only": {
+            "bias_kwh": -69.57997121212121,
+            "mae_kwh": 69.57997121212121,
+            "mae_per_day_equivalent_kwh": 23.193323737373735,
+            "mean_daywise_abs_kwh": 23.19332373737374,
+            "median_abs_kwh": 71.6051,
+            "n": 22,
+            "p90_abs_kwh": 90.62078000000001,
+            "rmse_kwh": 72.1926268245675,
+            "zero_block_errors": 0
+          },
+          "previous_week": {
+            "bias_kwh": 9.129680303030304,
+            "mae_kwh": 15.85863787878788,
+            "mae_per_day_equivalent_kwh": 5.286212626262627,
+            "mean_daywise_abs_kwh": 6.90344696969697,
+            "median_abs_kwh": 11.858466666666665,
+            "n": 22,
+            "p90_abs_kwh": 39.489933333333354,
+            "rmse_kwh": 21.91514224224032,
+            "zero_block_errors": 0
+          }
+        },
+        "unique_target_days": 66
+      },
+      "5": {
+        "eligible_starts": 22,
+        "methods": {
+          "bracketing_weeks": {
+            "bias_kwh": 4.903602272727273,
+            "mae_kwh": 15.912441666666666,
+            "mae_per_day_equivalent_kwh": 3.182488333333333,
+            "mean_daywise_abs_kwh": 5.522755909090909,
+            "median_abs_kwh": 12.198266666666669,
+            "n": 22,
+            "p90_abs_kwh": 32.92229666666668,
+            "rmse_kwh": 21.314897160673528,
+            "zero_block_errors": 0
+          },
+          "historical_global": {
+            "bias_kwh": 12.13011380374349,
+            "mae_kwh": 25.605306243996157,
+            "mae_per_day_equivalent_kwh": 5.121061248799231,
+            "mean_daywise_abs_kwh": 6.061844112595698,
+            "median_abs_kwh": 19.69037289465258,
+            "n": 22,
+            "p90_abs_kwh": 55.408136227985956,
+            "rmse_kwh": 32.69108002840383,
+            "zero_block_errors": 0
+          },
+          "historical_weekday": {
+            "bias_kwh": 11.446620188782257,
+            "mae_kwh": 26.28953290764393,
+            "mae_per_day_equivalent_kwh": 5.257906581528786,
+            "mean_daywise_abs_kwh": 6.14838935294346,
+            "median_abs_kwh": 22.36750589989036,
+            "n": 22,
+            "p90_abs_kwh": 59.70005586435066,
+            "rmse_kwh": 33.238575231238386,
+            "zero_block_errors": 0
+          },
+          "observed_only": {
+            "bias_kwh": -117.50140909090909,
+            "mae_kwh": 117.50140909090909,
+            "mae_per_day_equivalent_kwh": 23.50028181818182,
+            "mean_daywise_abs_kwh": 23.50028181818182,
+            "median_abs_kwh": 113.75651666666667,
+            "n": 22,
+            "p90_abs_kwh": 155.90283333333335,
+            "rmse_kwh": 121.3595821963841,
+            "zero_block_errors": 0
+          },
+          "previous_week": {
+            "bias_kwh": 10.164569696969696,
+            "mae_kwh": 19.944136363636364,
+            "mae_per_day_equivalent_kwh": 3.988827272727273,
+            "mean_daywise_abs_kwh": 6.342719393939394,
+            "median_abs_kwh": 15.126816666666667,
+            "n": 22,
+            "p90_abs_kwh": 31.92193,
+            "rmse_kwh": 25.791023587457477,
+            "zero_block_errors": 0
+          }
+        },
+        "unique_target_days": 110
+      }
+    },
+    "rolling": {
+      "1": {
+        "eligible_starts": 119,
+        "methods": {
+          "bracketing_weeks": {
+            "bias_kwh": 0.3723984593837535,
+            "mae_kwh": 5.505468207282913,
+            "mae_per_day_equivalent_kwh": 5.505468207282913,
+            "mean_daywise_abs_kwh": 5.505468207282913,
+            "median_abs_kwh": 4.33765,
+            "n": 119,
+            "p90_abs_kwh": 12.054733333333335,
+            "rmse_kwh": 7.305473706057645,
+            "zero_block_errors": 0
+          },
+          "historical_global": {
+            "bias_kwh": 2.323246595737239,
+            "mae_kwh": 6.208649932326438,
+            "mae_per_day_equivalent_kwh": 6.208649932326438,
+            "mean_daywise_abs_kwh": 6.208649932326438,
+            "median_abs_kwh": 4.634162087736151,
+            "n": 119,
+            "p90_abs_kwh": 14.16115791226385,
+            "rmse_kwh": 7.8397341540538195,
+            "zero_block_errors": 0
+          },
+          "historical_weekday": {
+            "bias_kwh": 2.225737945722583,
+            "mae_kwh": 6.108496793688625,
+            "mae_per_day_equivalent_kwh": 6.108496793688625,
+            "mean_daywise_abs_kwh": 6.108496793688625,
+            "median_abs_kwh": 4.7602810810810805,
+            "n": 119,
+            "p90_abs_kwh": 14.330494594594594,
+            "rmse_kwh": 8.014232453342805,
+            "zero_block_errors": 0
+          },
+          "observed_only": {
+            "bias_kwh": -23.603057983193278,
+            "mae_kwh": 23.603057983193278,
+            "mae_per_day_equivalent_kwh": 23.603057983193278,
+            "mean_daywise_abs_kwh": 23.603057983193278,
+            "median_abs_kwh": 23.302733333333332,
+            "n": 119,
+            "p90_abs_kwh": 32.41874,
+            "rmse_kwh": 24.762235420486924,
+            "zero_block_errors": 0
+          },
+          "previous_week": {
+            "bias_kwh": 1.3377277310924371,
+            "mae_kwh": 6.246155742296919,
+            "mae_per_day_equivalent_kwh": 6.246155742296919,
+            "mean_daywise_abs_kwh": 6.246155742296919,
+            "median_abs_kwh": 5.191233333333333,
+            "n": 119,
+            "p90_abs_kwh": 12.808486666666667,
+            "rmse_kwh": 8.422418399682424,
+            "zero_block_errors": 0
+          }
+        },
+        "unique_target_days": 119
+      },
+      "3": {
+        "eligible_starts": 119,
+        "methods": {
+          "bracketing_weeks": {
+            "bias_kwh": 1.3424240896358544,
+            "mae_kwh": 11.382587955182073,
+            "mae_per_day_equivalent_kwh": 3.794195985060691,
+            "mean_daywise_abs_kwh": 5.311437908496732,
+            "median_abs_kwh": 7.5514,
+            "n": 119,
+            "p90_abs_kwh": 27.669420000000002,
+            "rmse_kwh": 16.05390541862345,
+            "zero_block_errors": 0
+          },
+          "historical_global": {
+            "bias_kwh": 6.919676201777542,
+            "mae_kwh": 16.768939300446405,
+            "mae_per_day_equivalent_kwh": 5.589646433482135,
+            "mean_daywise_abs_kwh": 6.369371652804573,
+            "median_abs_kwh": 13.172280403458215,
+            "n": 119,
+            "p90_abs_kwh": 37.20114040345822,
+            "rmse_kwh": 21.335428113918397,
+            "zero_block_errors": 0
+          },
+          "historical_weekday": {
+            "bias_kwh": 6.947202589583615,
+            "mae_kwh": 16.92073686163313,
+            "mae_per_day_equivalent_kwh": 5.640245620544377,
+            "mean_daywise_abs_kwh": 6.356618022293878,
+            "median_abs_kwh": 13.219870924536856,
+            "n": 119,
+            "p90_abs_kwh": 35.529863201251004,
+            "rmse_kwh": 21.599494424148773,
+            "zero_block_errors": 0
+          },
+          "observed_only": {
+            "bias_kwh": -70.85923753501402,
+            "mae_kwh": 70.85923753501402,
+            "mae_per_day_equivalent_kwh": 23.619745845004672,
+            "mean_daywise_abs_kwh": 23.619745845004665,
+            "median_abs_kwh": 72.20373333333333,
+            "n": 119,
+            "p90_abs_kwh": 95.78104,
+            "rmse_kwh": 73.67733788696678,
+            "zero_block_errors": 0
+          },
+          "previous_week": {
+            "bias_kwh": 3.819993837535014,
+            "mae_kwh": 13.281119327731092,
+            "mae_per_day_equivalent_kwh": 4.427039775910364,
+            "mean_daywise_abs_kwh": 6.043298599439776,
+            "median_abs_kwh": 8.494033333333334,
+            "n": 119,
+            "p90_abs_kwh": 31.606180000000002,
+            "rmse_kwh": 18.496119400317795,
+            "zero_block_errors": 0
+          }
+        },
+        "unique_target_days": 165
+      },
+      "5": {
+        "eligible_starts": 119,
+        "methods": {
+          "bracketing_weeks": {
+            "bias_kwh": 2.5076382352941176,
+            "mae_kwh": 15.223625910364145,
+            "mae_per_day_equivalent_kwh": 3.044725182072829,
+            "mean_daywise_abs_kwh": 5.280848095238095,
+            "median_abs_kwh": 10.547166666666667,
+            "n": 119,
+            "p90_abs_kwh": 33.63036,
+            "rmse_kwh": 22.397912708640863,
+            "zero_block_errors": 0
+          },
+          "historical_global": {
+            "bias_kwh": 12.20876127000272,
+            "mae_kwh": 25.933238841934468,
+            "mae_per_day_equivalent_kwh": 5.1866477683868935,
+            "mean_daywise_abs_kwh": 6.371691393214347,
+            "median_abs_kwh": 19.72052289465258,
+            "n": 119,
+            "p90_abs_kwh": 58.459322894652594,
+            "rmse_kwh": 34.2353478972329,
+            "zero_block_errors": 0
+          },
+          "historical_weekday": {
+            "bias_kwh": 11.909690879873459,
+            "mae_kwh": 26.315531808012224,
+            "mae_per_day_equivalent_kwh": 5.2631063616024445,
+            "mean_daywise_abs_kwh": 6.367327408826646,
+            "median_abs_kwh": 19.37131152942746,
+            "n": 119,
+            "p90_abs_kwh": 60.278611790598,
+            "rmse_kwh": 34.686069301677776,
+            "zero_block_errors": 0
+          },
+          "observed_only": {
+            "bias_kwh": -117.42276162464987,
+            "mae_kwh": 117.42276162464987,
+            "mae_per_day_equivalent_kwh": 23.48455232492997,
+            "mean_daywise_abs_kwh": 23.48455232492997,
+            "median_abs_kwh": 121.37523333333334,
+            "n": 119,
+            "p90_abs_kwh": 154.13238666666666,
+            "rmse_kwh": 121.70090443976164,
+            "zero_block_errors": 0
+          },
+          "previous_week": {
+            "bias_kwh": 5.747507282913165,
+            "mae_kwh": 19.158352661064427,
+            "mae_per_day_equivalent_kwh": 3.8316705322128852,
+            "mean_daywise_abs_kwh": 6.041793221288515,
+            "median_abs_kwh": 12.352733333333333,
+            "n": 119,
+            "p90_abs_kwh": 39.1413,
+            "rmse_kwh": 26.803711941429178,
+            "zero_block_errors": 0
+          }
+        },
+        "unique_target_days": 211
+      }
+    }
+  },
+  "complete_2010_days": 304,
+  "historical_complete_days": 1041,
+  "historical_weekday_reference_counts_mon_sun": [
+    148,
+    153,
+    149,
+    153,
+    150,
+    148,
+    140
+  ],
+  "protocol_sha256": "7964dd516163c7c179855be6c5ed649e39e5e72e8cf96a277de83773d5ece9cf",
+  "python": "3.12.16",
+  "raw_sha256": "4259c9d7ece5dbee9ab8d53682baac68d791c864f0f64a52b4043cb3b90894b7",
+  "source": {
+    "complete_days_all_years": 1358,
+    "partial_or_incomplete_days": 84,
+    "recorded_minutes": 2075259
+  }
+}

@@ -51,3 +51,7 @@ The official download fetcher verifies the pinned archive digest before writing.
 ## Limits
 
 This is one historical household, not a representative building stock. Artificial masks differ from natural missingness, and their day-energy error estimates do not establish recovery of missing actual energy. Some measured days are excluded as they lack a complete reference; selection may alter the sample. No causal, prospective, business ROI, nationwide generalization or deployment claims. No new licensing terms are granted for original study code.
+
+## Follow-up: whole-day and multi-day gaps
+
+[Multi-day gap sensitivity](multiday-gap-sensitivity/README.md) compares 24-, 72- and 120-hour artificial contiguous gaps on 119 matched historical rolling anchors plus 22 fixed nonoverlapping blocks. Bracketing-week estimates use later observed context and are not forecasts. Five independent tests and Mac replay matched all numerical metrics; only interpreter metadata differed. Published aggregate results only, no raw readings or individual dated predictions. This does not establish recovery of actual outages or general household behavior.
