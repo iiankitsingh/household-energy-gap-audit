@@ -55,3 +55,7 @@ This is one historical household, not a representative building stock. Artificia
 ## Follow-up: whole-day and multi-day gaps
 
 [Multi-day gap sensitivity](multiday-gap-sensitivity/README.md) compares 24-, 72- and 120-hour artificial contiguous gaps on 119 matched historical rolling anchors plus 22 fixed nonoverlapping blocks. Bracketing-week estimates use later observed context and are not forecasts. Five independent tests and Mac replay matched all numerical metrics; only interpreter metadata differed. Published aggregate results only, no raw readings or individual dated predictions. This does not establish recovery of actual outages or general household behavior.
+
+## Follow-up: measurement cadence and phase sensitivity
+
+[Cadence thinning sensitivity](cadence-sampling-sensitivity/README.md) retrospectively compares 149,380 fixed day-phase proxies across 1,358 source-complete days and four cadences. Pooled bias is exactly zero by the all-phase identity, but pooled MAE rises from .183 kWh (5 minutes) to 1.759 kWh (60 minutes); exact interval means preserve the recorded-day energy. Independent Decimal source audit, seven tests and byte-identical cloud replay pass. Aggregate-only measurement proxy, no occupancy, actual meter, tariff, savings or forecast claim.
